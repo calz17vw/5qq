@@ -1,0 +1,14 @@
+{
+  "name": "separator-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that sends a per-channel separator image after every message and provides a control panel.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.13.0"
+  }
+}
